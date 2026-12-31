@@ -1,0 +1,36 @@
+# Quartus II generated build artifacts / cache
+quartus/db/
+quartus/incremental_db/
+quartus/output_files/
+quartus/*.log
+quartus/*.qws
+quartus/*.rpt
+quartus/*.summary
+quartus/*.jdi
+quartus/*.sld
+quartus/*.sopcinfo
+quartus/*.pin
+quartus/*.sof
+quartus/*.pof
+quartus/PLLJ_PLLSPE_INFO.txt
+
+# ModelSim generated files
+sim/work/
+sim/transcript
+sim/*.wlf
+sim/*.vstf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# OS / Editor temp files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+*.tmp
+~$*.docx
+~$*.pptx
